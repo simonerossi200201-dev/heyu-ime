@@ -1,0 +1,507 @@
+# HEYU Polyglot Lexicon (IT)
+# Format: ascii_key<TAB>word<TAB>freq<TAB>gloss
+perche	perché	9900000	因为 / 为什么
+piu	più	9895500	更多 / 最
+grazie	grazie	9891000	谢谢
+buongiorno	buongiorno	9886500	早上好 / 你好
+buonasera	buonasera	9882000	晚上好
+gia	già	9877500	已经
+buonanotte	buonanotte	9873000	晚安
+arrivederci	arrivederci	9868500	再见
+cosi	così	9864000	如此 / 这样
+puo	può	9859500	可以 / 能够
+prego	prego	9855000	不客气 / 请
+pero	però	9850500	但是 / 然而
+scusi	scusi	9846000	打扰一下 / 抱歉
+perfavore	per favore	9841500	请
+cioe	cioè	9837000	也就是说
+midispiace	mi dispiace	9832500	对不起 / 很遗憾
+citta	città	9828000	城市
+universita	università	9823500	大学
+realta	realtà	9819000	现实
+verita	verità	9814500	真相 / 真理
+liberta	libertà	9810000	自由
+societa	società	9805500	社会 / 公司
+importante	importante	9801000	重要的
+possibilita	possibilità	9796500	可能性
+attivita	attività	9792000	活动
+qualita	qualità	9787500	质量 / 品质
+appartamento	appartamento	9783000	公寓
+difficolta	difficoltà	9778500	困难
+ristorante	ristorante	9774000	餐厅
+capacita	capacità	9769500	能力
+interessante	interessante	9765000	有趣的
+opportunita	opportunità	9760500	机会
+intelligente	intelligente	9756000	聪明的
+indipendente	indipendente	9751500	独立的
+responsabilita	responsabilità	9747000	责任
+velocita	velocità	9742500	速度
+internazionale	internazionale	9738000	国际的
+felicita	felicità	9733500	幸福
+informazione	informazione	9729000	信息
+curiosita	curiosità	9724500	好奇心
+situazione	situazione	9720000	情况 / 局势
+caffe	caffè	9715500	咖啡
+attenzione	attenzione	9711000	注意
+te	tè	9706500	茶
+lunedi	lunedì	9702000	星期一
+martedi	martedì	9697500	星期二
+mercoledi	mercoledì	9693000	星期三
+giovedi	giovedì	9688500	星期四
+venerdi	venerdì	9684000	星期五
+sabato	sabato	9679500	星期六
+domenica	domenica	9675000	星期日
+meta	metà	9670500	一半
+eta	età	9666000	年龄 / 时代
+papa	papà	9661500	爸爸
+mamma	mamma	9657000	妈妈
+la	là	9652500	那里
+li	lì	9648000	那里
+si	sì	9643500	是的
+ne	né	9639000	也不
+se	sé	9634500	自己
+e	è	9630000	是 (is)
+ciao	ciao	9625500	你好 / 拜拜
+bene	bene	9621000	好
+molto	molto	9616500	非常 / 很多
+tutto	tutto	9612000	一切 / 全部
+sempre	sempre	9607500	总是
+ancora	ancora	9603000	还 / 仍然
+adesso	adesso	9598500	现在
+oggi	oggi	9594000	今天
+domani	domani	9589500	明天
+ieri	ieri	9585000	昨天
+subito	subito	9580500	马上
+presto	presto	9576000	早 / 很快
+tardi	tardi	9571500	晚
+dopo	dopo	9567000	之后
+prima	prima	9562500	之前
+mentre	mentre	9558000	同时 / 当……时
+quando	quando	9553500	什么时候
+dove	dove	9549000	哪里
+come	come	9544500	怎样 / 如何
+quanto	quanto	9540000	多少
+quale	quale	9535500	哪个
+chi	chi	9531000	谁
+cosa	cosa	9526500	什么
+niente	niente	9522000	没什么
+nessuno	nessuno	9517500	没有人
+qualcuno	qualcuno	9513000	某人
+qualcosa	qualcosa	9508500	某事
+ovunque	ovunque	9504000	到处
+comunque	comunque	9499500	无论如何
+quindi	quindi	9495000	因此 / 所以
+allora	allora	9490500	那么
+anche	anche	9486000	也
+invece	invece	9481500	相反
+oppure	oppure	9477000	或者
+altrimenti	altrimenti	9472500	否则
+magari	magari	9468000	也许 / 但愿
+forse	forse	9463500	也许
+sicuramente	sicuramente	9459000	肯定地
+certamente	certamente	9454500	当然
+veramente	veramente	9450000	真的
+davvero	davvero	9445500	真的吗
+praticamente	praticamente	9441000	实际上
+finalmente	finalmente	9436500	终于
+ovviamente	ovviamente	9432000	显然
+naturalmente	naturalmente	9427500	自然地
+specialmente	specialmente	9423000	尤其是
+soltanto	soltanto	9418500	仅仅
+esattamente	esattamente	9414000	正是 / 准确地
+immediatamente	immediatamente	9409500	立即
+facilmente	facilmente	9405000	容易地
+rapidamente	rapidamente	9400500	快速地
+perfettamente	perfettamente	9396000	完美地
+completamente	completamente	9391500	完全地
+assolutamente	assolutamente	9387000	绝对地
+probabilmente	probabilmente	9382500	可能
+purtroppo	purtroppo	9378000	不幸的是
+fortunatamente	fortunatamente	9373500	幸运的是
+sinceramente	sinceramente	9369000	真诚地
+onestamente	onestamente	9364500	老实说
+essere	essere	9360000	是 / 存在
+avere	avere	9355500	有
+fare	fare	9351000	做
+dire	dire	9346500	说
+andare	andare	9342000	去
+venire	venire	9337500	来
+vedere	vedere	9333000	看见
+sapere	sapere	9328500	知道
+conoscere	conoscere	9324000	认识 / 了解
+volere	volere	9319500	想要
+potere	potere	9315000	能够
+dovere	dovere	9310500	必须
+parlare	parlare	9306000	说话
+ascoltare	ascoltare	9301500	听
+leggere	leggere	9297000	读
+scrivere	scrivere	9292500	写
+capire	capire	9288000	理解
+imparare	imparare	9283500	学习
+studiare	studiare	9279000	学习 / 研究
+lavorare	lavorare	9274500	工作
+pensare	pensare	9270000	思考 / 认为
+credere	credere	9265500	相信
+sperare	sperare	9261000	希望
+amare	amare	9256500	爱
+vivere	vivere	9252000	生活
+mangiare	mangiare	9247500	吃
+bere	bere	9243000	喝
+dormire	dormire	9238500	睡觉
+aprire	aprire	9234000	打开
+chiudere	chiudere	9229500	关闭
+iniziare	iniziare	9225000	开始
+finire	finire	9220500	结束
+continuare	continuare	9216000	继续
+provare	provare	9211500	尝试
+trovare	trovare	9207000	找到
+cercare	cercare	9202500	寻找
+prendere	prendere	9198000	拿 / 乘坐
+portare	portare	9193500	带来
+dare	dare	9189000	给
+ricevere	ricevere	9184500	收到
+mandare	mandare	9180000	发送
+inviare	inviare	9175500	发送
+aiutare	aiutare	9171000	帮助
+chiedere	chiedere	9166500	询问 / 请求
+rispondere	rispondere	9162000	回答
+spiegare	spiegare	9157500	解释
+ricordare	ricordare	9153000	记住
+dimenticare	dimenticare	9148500	忘记
+scegliere	scegliere	9144000	选择
+decidere	decidere	9139500	决定
+cambiare	cambiare	9135000	改变
+migliorare	migliorare	9130500	改进
+risolvere	risolvere	9126000	解决
+controllare	controllare	9121500	检查
+verificare	verificare	9117000	验证
+confermare	confermare	9112500	确认
+preparare	preparare	9108000	准备
+organizzare	organizzare	9103500	组织
+usare	usare	9099000	使用
+utilizzare	utilizzare	9094500	利用 / 使用
+scaricare	scaricare	9090000	下载
+installare	installare	9085500	安装
+aggiornare	aggiornare	9081000	更新
+salvare	salvare	9076500	保存
+cancellare	cancellare	9072000	删除
+copiare	copiare	9067500	复制
+incollare	incollare	9063000	粘贴
+stampare	stampare	9058500	打印
+faro	farò	9054000	我将做
+saro	sarò	9049500	我将是
+avro	avrò	9045000	我将有
+andro	andrò	9040500	我将去
+verro	verrò	9036000	我将来
+potro	potrò	9031500	我将能
+dovro	dovrò	9027000	我将必须
+vorro	vorrò	9022500	我将想要
+diro	dirò	9018000	我将说
+vedro	vedrò	9013500	我将看
+sapro	saprò	9009000	我将知道
+daro	darò	9004500	我将给
+fara	farà	9000000	他将做
+sara	sarà	8995500	他将是
+avra	avrà	8991000	他将有
+andra	andrà	8986500	他将去
+verra	verrà	8982000	他将来
+potra	potrà	8977500	他将能
+dovra	dovrà	8973000	他将必须
+vorra	vorrà	8968500	他将想要
+puoi	puoi	8964000	你可以
+posso	posso	8959500	我可以
+possiamo	possiamo	8955000	我们可以
+possono	possono	8950500	他们可以
+voglio	voglio	8946000	我想要
+vuoi	vuoi	8941500	你想要
+vuole	vuole	8937000	他想要
+vogliamo	vogliamo	8932500	我们想要
+devo	devo	8928000	我必须
+devi	devi	8923500	你必须
+deve	deve	8919000	他必须
+dobbiamo	dobbiamo	8914500	我们必须
+faccio	faccio	8910000	我做
+fai	fai	8905500	你做
+facciamo	facciamo	8901000	我们做
+fanno	fanno	8896500	他们做
+sono	sono	8892000	我是 / 他们是
+siamo	siamo	8887500	我们是
+siete	siete	8883000	你们是
+stato	stato	8878500	状态 / 是过
+abbiamo	abbiamo	8874000	我们有
+avete	avete	8869500	你们有
+hanno	hanno	8865000	他们有
+c'e	c'è	8860500	有 (单数)
+cisono	ci sono	8856000	有 (复数)
+vabene	va bene	8851500	好的 / 没问题
+d'accordo	d'accordo	8847000	同意
+nessunproblema	nessun problema	8842500	没问题
+apresto	a presto	8838000	回头见
+adomani	a domani	8833500	明天见
+inboccaallupo	in bocca al lupo	8829000	祝好运
+tantiauguri	tanti auguri	8824500	祝贺
+casa	casa	8820000	家
+famiglia	famiglia	8815500	家庭
+amico	amico	8811000	朋友
+amica	amica	8806500	女性朋友
+persona	persona	8802000	人
+gente	gente	8797500	人们
+uomo	uomo	8793000	男人
+donna	donna	8788500	女人
+bambino	bambino	8784000	孩子
+ragazzo	ragazzo	8779500	男孩
+ragazza	ragazza	8775000	女孩
+fratello	fratello	8770500	兄弟
+sorella	sorella	8766000	姐妹
+madre	madre	8761500	母亲
+padre	padre	8757000	父亲
+figlio	figlio	8752500	儿子
+figlia	figlia	8748000	女儿
+marito	marito	8743500	丈夫
+moglie	moglie	8739000	妻子
+lavoro	lavoro	8734500	工作
+ufficio	ufficio	8730000	办公室
+scuola	scuola	8725500	学校
+studente	studente	8721000	学生
+professore	professore	8716500	教授 / 老师
+medico	medico	8712000	医生
+ospedale	ospedale	8707500	医院
+farmacia	farmacia	8703000	药店
+negozio	negozio	8698500	商店
+supermercato	supermercato	8694000	超市
+mercato	mercato	8689500	市场
+strada	strada	8685000	街道
+piazza	piazza	8680500	广场
+stazione	stazione	8676000	车站
+aeroporto	aeroporto	8671500	机场
+treno	treno	8667000	火车
+autobus	autobus	8662500	公交车
+macchina	macchina	8658000	汽车
+bicicletta	bicicletta	8653500	自行车
+biglietto	biglietto	8649000	票
+viaggio	viaggio	8644500	旅行
+vacanza	vacanza	8640000	假期
+albergo	albergo	8635500	酒店
+camera	camera	8631000	房间
+chiave	chiave	8626500	钥匙
+acqua	acqua	8622000	水
+pane	pane	8617500	面包
+pasta	pasta	8613000	意面
+pizza	pizza	8608500	披萨
+vino	vino	8604000	葡萄酒
+birra	birra	8599500	啤酒
+latte	latte	8595000	牛奶
+formaggio	formaggio	8590500	奶酪
+carne	carne	8586000	肉
+pesce	pesce	8581500	鱼
+verdura	verdura	8577000	蔬菜
+frutta	frutta	8572500	水果
+colazione	colazione	8568000	早餐
+pranzo	pranzo	8563500	午餐
+cena	cena	8559000	晚餐
+conto	conto	8554500	账单
+tempo	tempo	8550000	时间 / 天气
+giorno	giorno	8545500	天
+notte	notte	8541000	夜晚
+mattina	mattina	8536500	早晨
+pomeriggio	pomeriggio	8532000	下午
+sera	sera	8527500	晚上
+settimana	settimana	8523000	星期
+mese	mese	8518500	月
+anno	anno	8514000	年
+ora	ora	8509500	小时 / 现在
+minuto	minuto	8505000	分钟
+secondo	secondo	8500500	秒 / 第二
+gennaio	gennaio	8496000	一月
+febbraio	febbraio	8491500	二月
+marzo	marzo	8487000	三月
+aprile	aprile	8482500	四月
+maggio	maggio	8478000	五月
+giugno	giugno	8473500	六月
+luglio	luglio	8469000	七月
+agosto	agosto	8464500	八月
+settembre	settembre	8460000	九月
+ottobre	ottobre	8455500	十月
+novembre	novembre	8451000	十一月
+dicembre	dicembre	8446500	十二月
+primavera	primavera	8442000	春天
+estate	estate	8437500	夏天
+autunno	autunno	8433000	秋天
+inverno	inverno	8428500	冬天
+sole	sole	8424000	太阳
+pioggia	pioggia	8419500	雨
+neve	neve	8415000	雪
+vento	vento	8410500	风
+caldo	caldo	8406000	热
+freddo	freddo	8401500	冷
+mare	mare	8397000	海
+montagna	montagna	8392500	山
+mondo	mondo	8388000	世界
+paese	paese	8383500	国家 / 乡村
+italia	Italia	8379000	意大利
+italiano	italiano	8374500	意大利语
+cinese	cinese	8370000	中文
+inglese	inglese	8365500	英语
+spagnolo	spagnolo	8361000	西班牙语
+tedesco	tedesco	8356500	德语
+francese	francese	8352000	法语
+europa	Europa	8347500	欧洲
+roma	Roma	8343000	罗马
+milano	Milano	8338500	米兰
+firenze	Firenze	8334000	佛罗伦萨
+venezia	Venezia	8329500	威尼斯
+napoli	Napoli	8325000	那不勒斯
+torino	Torino	8320500	都灵
+problema	problema	8316000	问题
+soluzione	soluzione	8311500	解决方案
+domanda	domanda	8307000	问题 / 提问
+risposta	risposta	8302500	回答
+idea	idea	8298000	想法
+progetto	progetto	8293500	项目
+programma	programma	8289000	程序 / 计划
+sistema	sistema	8284500	系统
+sicurezza	sicurezza	8280000	安全
+privacy	privacy	8275500	隐私
+tecnologia	tecnologia	8271000	技术
+computer	computer	8266500	电脑
+telefono	telefono	8262000	电话
+messaggio	messaggio	8257500	消息
+parola	parola	8253000	词
+frase	frase	8248500	句子
+lingua	lingua	8244000	语言
+libro	libro	8239500	书
+storia	storia	8235000	历史 / 故事
+musica	musica	8230500	音乐
+film	film	8226000	电影
+arte	arte	8221500	艺术
+cultura	cultura	8217000	文化
+natura	natura	8212500	自然
+vita	vita	8208000	生活 / 生命
+amore	amore	8203500	爱
+pace	pace	8199000	和平 / 平安
+fede	fede	8194500	信心 / 信仰
+speranza	speranza	8190000	盼望 / 希望
+grazia	grazia	8185500	恩典
+chiesa	chiesa	8181000	教会
+preghiera	preghiera	8176500	祷告
+bibbia	Bibbia	8172000	圣经
+vangelo	Vangelo	8167500	福音
+dio	Dio	8163000	神 / 上帝
+gesu	Gesù	8158500	耶稣
+cristo	Cristo	8154000	基督
+spirito	Spirito	8149500	圣灵 / 精神
+cuore	cuore	8145000	心
+anima	anima	8140500	灵魂
+grande	grande	8136000	大的
+piccolo	piccolo	8131500	小的
+nuovo	nuovo	8127000	新的
+vecchio	vecchio	8122500	旧的 / 老的
+buono	buono	8118000	好的
+cattivo	cattivo	8113500	坏的
+bello	bello	8109000	美丽的
+brutto	brutto	8104500	丑的
+facile	facile	8100000	容易的
+difficile	difficile	8095500	困难的
+veloce	veloce	8091000	快的
+lento	lento	8086500	慢的
+lungo	lungo	8082000	长的
+corto	corto	8077500	短的
+alto	alto	8073000	高的
+basso	basso	8068500	低的
+forte	forte	8064000	强的
+debole	debole	8059500	弱的
+vero	vero	8055000	真实的
+falso	falso	8050500	假的
+giusto	giusto	8046000	正确的
+sbagliato	sbagliato	8041500	错误的
+libero	libero	8037000	自由的 / 空闲的
+occupato	occupato	8032500	忙碌的
+felice	felice	8028000	快乐的
+triste	triste	8023500	悲伤的
+stanco	stanco	8019000	累的
+pronto	pronto	8014500	准备好的
+aperto	aperto	8010000	开着的
+chiuso	chiuso	8005500	关着的
+pieno	pieno	8001000	满的
+vuoto	vuoto	7996500	空的
+pulito	pulito	7992000	干净的
+sporco	sporco	7987500	脏的
+chiaro	chiaro	7983000	清晰的
+scuro	scuro	7978500	暗的
+semplice	semplice	7974000	简单的
+complesso	complesso	7969500	复杂的
+possibile	possibile	7965000	可能的
+impossibile	impossibile	7960500	不可能的
+necessario	necessario	7956000	必要的
+utile	utile	7951500	有用的
+inutile	inutile	7947000	无用的
+diverso	diverso	7942500	不同的
+uguale	uguale	7938000	相同的
+simile	simile	7933500	相似的
+stesso	stesso	7929000	同一个
+altro	altro	7924500	其他的
+primo	primo	7920000	第一
+terzo	terzo	7911000	第三
+ultimo	ultimo	7906500	最后的
+prossimo	prossimo	7902000	下一个
+scorso	scorso	7897500	上一个
+migliore	migliore	7893000	更好的
+peggiore	peggiore	7888500	更差的
+maggiore	maggiore	7884000	更大的
+minore	minore	7879500	更小的
+superiore	superiore	7875000	更高的
+inferiore	inferiore	7870500	更低的
+comunita	comunità	7866000	社区
+identita	identità	7861500	身份
+priorita	priorità	7857000	优先级
+quantita	quantità	7852500	数量
+semplicita	semplicità	7848000	简洁性
+stabilita	stabilità	7843500	稳定性
+efficienza	efficienza	7834500	效率
+produttivita	produttività	7830000	生产力
+creativita	creatività	7825500	创造力
+sensibilita	sensibilità	7821000	敏感度
+dignita	dignità	7816500	尊严
+umilta	umiltà	7812000	谦卑
+eternita	eternità	7807500	永恒
+umanita	umanità	7803000	人类
+modernita	modernità	7798500	现代性
+serieta	serietà	7794000	严肃性
+sincerita	sincerità	7789500	真诚
+fedelta	fedeltà	7785000	忠诚
+carita	carità	7780500	慈爱
+santita	santità	7776000	圣洁
+bonta	bontà	7771500	良善
+pieta	pietà	7767000	怜悯 / 虔诚
+volonta	volontà	7762500	意志
+novita	novità	7758000	新闻 / 新事物
+facolta	facoltà	7753500	学院 / 能力
+necessita	necessità	7744500	必要性
+affinche	affinché	7740000	以便
+benche	benché	7735500	尽管
+finche	finché	7731000	直到
+giacche	giacché	7726500	既然
+nonche	nonché	7722000	以及
+poiche	poiché	7717500	因为
+purche	purché	7713000	只要
+sicche	sicché	7708500	以至于
+cosicche	cosicché	7704000	以至于
+talche	talché	7699500	以至于
+percio	perciò	7695000	因此
+anziche	anziché	7690500	而不是
+piuttosto	piuttosto	7686000	宁愿 / 相当
+tuttavia	tuttavia	7681500	然而
+nondimeno	nondimeno	7677000	尽管如此
+eppure	eppure	7672500	然而
+dunque	dunque	7668000	因此
+pertanto	pertanto	7663500	因此
+inoltre	inoltre	7659000	此外
+infatti	infatti	7654500	事实上
+insomma	insomma	7650000	总之
+almeno	almeno	7645500	至少
+appena	appena	7641000	刚刚
+abbastanza	abbastanza	7636500	足够
+troppo	troppo	7632000	太多
+poco	poco	7627500	少
+tanto	tanto	7623000	很多
+parecchio	parecchio	7618500	相当多

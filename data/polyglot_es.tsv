@@ -1,0 +1,605 @@
+# HEYU Polyglot Lexicon (ES)
+# Format: ascii_key<TAB>word<TAB>freq<TAB>gloss
+espanol	español	9900000	西班牙语
+espana	España	9895500	西班牙
+ano	año	9891000	年
+anos	años	9886500	年 / 岁
+manana	mañana	9882000	明天 / 早晨
+tambien	también	9877500	也
+mas	más	9873000	更 / 更多
+esta	está	9868500	在 / 是
+estan	están	9864000	在 / 是 (复)
+estas	estás	9859500	你在 / 你是
+que	qué	9855000	什么
+muchasgracias	muchas gracias	9850500	非常感谢
+como	cómo	9846000	怎样 / 如何
+cuando	cuándo	9841500	什么时候
+buenosdias	buenos días	9837000	早上好
+donde	dónde	9832500	哪里
+porfavor	por favor	9828000	请
+quien	quién	9823500	谁
+buenastardes	buenas tardes	9819000	下午好
+nino	niño	9814500	男孩 / 孩子
+buenasnoches	buenas noches	9810000	晚上好 / 晚安
+nina	niña	9805500	女孩
+pequeno	pequeño	9801000	小的
+losiento	lo siento	9796500	对不起
+pequena	pequeña	9792000	小的 (阴)
+senor	señor	9787500	先生
+dia	día	9783000	天 / 日子
+senora	señora	9778500	女士 / 夫人
+senorita	señorita	9774000	小姐
+hastaluego	hasta luego	9769500	回头见
+hastamanana	hasta mañana	9765000	明天见
+dias	días	9760500	天 / 日子
+sueno	sueño	9756000	梦 / 梦想
+otono	otoño	9751500	秋天
+companero	compañero	9747000	同伴 / 同事
+compania	compañía	9742500	公司 / 陪伴
+informacion	información	9738000	信息
+situacion	situación	9733500	情况
+cancion	canción	9729000	歌曲
+asi	así	9724500	这样 / 如此
+corazon	corazón	9720000	心 / 心脏
+aqui	aquí	9715500	这里
+razon	razón	9711000	原因 / 道理
+despues	después	9706500	之后
+atencion	atención	9702000	注意
+ademas	además	9697500	此外 / 而且
+alli	allí	9693000	那里
+educacion	educación	9688500	教育
+todavia	todavía	9684000	仍然 / 还
+relacion	relación	9679500	关系
+pais	país	9675000	国家
+habitacion	habitación	9670500	房间
+segun	según	9666000	根据
+paises	países	9661500	国家 (复)
+solucion	solución	9657000	解决方案
+comunicacion	comunicación	9652500	沟通 / 通信
+ningun	ningún	9648000	没有任何
+organizacion	organización	9643500	组织
+algun	algún	9639000	某个
+investigacion	investigación	9634500	研究 / 调查
+dificil	difícil	9630000	困难的
+direccion	dirección	9625500	地址 / 方向
+facil	fácil	9621000	容易的
+ultimo	último	9616500	最后的
+decision	decisión	9612000	决定
+accion	acción	9607500	行动
+proximo	próximo	9603000	下一个
+numero	número	9598500	数字 / 号码
+opinion	opinión	9594000	意见
+musica	música	9589500	音乐
+ocasion	ocasión	9585000	机会 / 场合
+publico	público	9580500	公共的 / 公众
+politica	política	9576000	政治 / 政策
+economico	económico	9571500	经济的
+medico	médico	9567000	医生
+tecnico	técnico	9562500	技术的
+unico	único	9558000	唯一的
+rapido	rápido	9553500	快速的
+telefono	teléfono	9549000	电话
+pelicula	película	9544500	电影
+hola	hola	9540000	你好
+adios	adiós	9535500	再见
+gracias	gracias	9531000	谢谢
+denada	de nada	9526500	不客气
+perdon	perdón	9522000	抱歉 / 请原谅
+disculpe	disculpe	9517500	打扰一下
+si	sí	9513000	是的
+claro	claro	9508500	当然 / 清楚
+bueno	bueno	9504000	好的
+bien	bien	9499500	好
+muy	muy	9495000	非常
+mucho	mucho	9490500	很多
+poco	poco	9486000	少
+todo	todo	9481500	一切 / 全部
+nada	nada	9477000	没有什么
+siempre	siempre	9472500	总是
+nunca	nunca	9468000	从不
+ahora	ahora	9463500	现在
+hoy	hoy	9459000	今天
+ayer	ayer	9454500	昨天
+pronto	pronto	9450000	很快
+tarde	tarde	9445500	晚 / 下午
+antes	antes	9441000	之前
+luego	luego	9436500	然后
+mientras	mientras	9432000	当……时
+porque	porque	9427500	因为
+porque	por qué	9423000	为什么
+pero	pero	9418500	但是
+sino	sino	9414000	而是
+aunque	aunque	9409500	虽然
+entonces	entonces	9405000	那么 / 当时
+quizas	quizás	9400500	也许
+quiza	quizá	9396000	也许
+talvez	tal vez	9391500	也许
+seguro	seguro	9387000	确定 / 安全
+claroquesi	claro que sí	9382500	当然可以
+sinembargo	sin embargo	9378000	然而
+porlotanto	por lo tanto	9373500	因此
+esdecir	es decir	9369000	也就是说
+enrealidad	en realidad	9364500	实际上
+porsupuesto	por supuesto	9360000	当然
+encambio	en cambio	9355500	相反
+sobretodo	sobre todo	9351000	尤其是
+almenos	al menos	9346500	至少
+casi	casi	9342000	几乎
+solo	solo	9337500	仅仅 / 独自
+solo	sólo	9333000	仅仅
+aun	aún	9328500	仍然 / 甚至
+ya	ya	9324000	已经
+todaviano	todavía no	9319500	还没有
+tampoco	tampoco	9315000	也不
+incluso	incluso	9310500	甚至
+acerca	acerca	9306000	关于
+hacia	hacia	9301500	朝向
+hasta	hasta	9297000	直到
+desde	desde	9292500	自从 / 从
+entre	entre	9288000	在……之间
+sobre	sobre	9283500	关于 / 在……上面
+contra	contra	9279000	反对
+durante	durante	9274500	在……期间
+mediante	mediante	9270000	通过
+traves	través	9265500	通过
+alguien	alguien	9261000	某人
+nadie	nadie	9256500	没有人
+algo	algo	9252000	某事
+cualquier	cualquier	9247500	任何
+cual	cuál	9243000	哪个
+cuales	cuáles	9238500	哪些
+cuanto	cuánto	9234000	多少
+cuantos	cuántos	9229500	多少个
+quienes	quiénes	9225000	谁 (复)
+dondeesta	dónde está	9220500	在哪里
+ser	ser	9216000	是
+estar	estar	9211500	在 / 处于
+tener	tener	9207000	有
+hacer	hacer	9202500	做
+poder	poder	9198000	能够
+decir	decir	9193500	说
+ir	ir	9189000	去
+ver	ver	9184500	看见
+dar	dar	9180000	给
+saber	saber	9175500	知道
+querer	querer	9171000	想要 / 爱
+llegar	llegar	9166500	到达
+pasar	pasar	9162000	经过 / 发生
+deber	deber	9157500	应该 / 必须
+poner	poner	9153000	放
+parecer	parecer	9148500	似乎
+quedar	quedar	9144000	留下 / 约定
+creer	creer	9139500	相信
+hablar	hablar	9135000	说话
+llevar	llevar	9130500	带 / 穿
+dejar	dejar	9126000	离开 / 允许
+seguir	seguir	9121500	继续 / 跟随
+encontrar	encontrar	9117000	找到
+llamar	llamar	9112500	称呼 / 打电话
+venir	venir	9108000	来
+pensar	pensar	9103500	思考
+salir	salir	9099000	出去
+volver	volver	9094500	回来
+tomar	tomar	9090000	拿 / 喝
+conocer	conocer	9085500	认识 / 了解
+vivir	vivir	9081000	生活
+sentir	sentir	9076500	感觉
+tratar	tratar	9072000	尝试 / 对待
+mirar	mirar	9067500	看
+contar	contar	9063000	数 / 讲述
+empezar	empezar	9058500	开始
+esperar	esperar	9054000	等待 / 希望
+buscar	buscar	9049500	寻找
+existir	existir	9045000	存在
+entrar	entrar	9040500	进入
+trabajar	trabajar	9036000	工作
+escribir	escribir	9031500	写
+perder	perder	9027000	失去
+producir	producir	9022500	生产
+ocurrir	ocurrir	9018000	发生
+entender	entender	9013500	理解
+pedir	pedir	9009000	请求
+recibir	recibir	9004500	收到
+recordar	recordar	9000000	记住
+terminar	terminar	8995500	结束
+permitir	permitir	8991000	允许
+aparecer	aparecer	8986500	出现
+conseguir	conseguir	8982000	获得
+comenzar	comenzar	8977500	开始
+servir	servir	8973000	服务 / 有用
+sacar	sacar	8968500	拿出
+necesitar	necesitar	8964000	需要
+mantener	mantener	8959500	保持
+resultar	resultar	8955000	结果是
+leer	leer	8950500	读
+caer	caer	8946000	掉落
+cambiar	cambiar	8941500	改变
+presentar	presentar	8937000	介绍 / 展示
+crear	crear	8932500	创造
+abrir	abrir	8928000	打开
+cerrar	cerrar	8923500	关闭
+considerar	considerar	8919000	考虑
+oir	oír	8914500	听见
+escuchar	escuchar	8910000	聆听
+aprender	aprender	8905500	学习
+estudiar	estudiar	8901000	学习
+ensenar	enseñar	8896500	教
+ayudar	ayudar	8892000	帮助
+explicar	explicar	8887500	解释
+preguntar	preguntar	8883000	问
+responder	responder	8878500	回答
+contestar	contestar	8874000	回复
+enviar	enviar	8869500	发送
+mandar	mandar	8865000	发送
+comprar	comprar	8860500	买
+vender	vender	8856000	卖
+pagar	pagar	8851500	支付
+comer	comer	8847000	吃
+beber	beber	8842500	喝
+dormir	dormir	8838000	睡觉
+descansar	descansar	8833500	休息
+caminar	caminar	8829000	走路
+correr	correr	8824500	跑
+viajar	viajar	8820000	旅行
+jugar	jugar	8815500	玩
+ganar	ganar	8811000	赢 / 赚
+usar	usar	8806500	使用
+utilizar	utilizar	8802000	使用
+mejorar	mejorar	8797500	改进
+resolver	resolver	8793000	解决
+confirmar	confirmar	8788500	确认
+verificar	verificar	8784000	验证
+guardar	guardar	8779500	保存
+borrar	borrar	8775000	删除
+copiar	copiar	8770500	复制
+pegar	pegar	8766000	粘贴
+descargar	descargar	8761500	下载
+instalar	instalar	8757000	安装
+actualizar	actualizar	8752500	更新
+reiniciar	reiniciar	8748000	重启
+funcionar	funcionar	8743500	运行 / 奏效
+elegir	elegir	8739000	选择
+decidir	decidir	8734500	决定
+olvidar	olvidar	8730000	忘记
+preparar	preparar	8725500	准备
+organizar	organizar	8721000	组织
+compartir	compartir	8716500	分享
+proteger	proteger	8712000	保护
+cifrar	cifrar	8707500	加密
+sincronizar	sincronizar	8703000	同步
+traducir	traducir	8698500	翻译
+hare	haré	8694000	我将做
+sere	seré	8689500	我将是
+tendre	tendré	8685000	我将有
+podre	podré	8680500	我将能
+dire	diré	8676000	我将说
+vendre	vendré	8671500	我将来
+sabre	sabré	8667000	我将知道
+querre	querré	8662500	我将想要
+hara	hará	8658000	他将做
+sera	será	8653500	他将是
+tendra	tendrá	8649000	他将有
+podra	podrá	8644500	他将能
+habra	habrá	8640000	将会有
+estara	estará	8635500	将会在
+ire	iré	8631000	我将去
+vere	veré	8626500	我将看
+estabien	está bien	8622000	好的 / 没问题
+nohayproblema	no hay problema	8617500	没问题
+conmuchogusto	con mucho gusto	8613000	很乐意
+quetal	qué tal	8608500	你好吗 / 怎么样
+casa	casa	8604000	家
+familia	familia	8599500	家庭
+amigo	amigo	8595000	朋友
+amiga	amiga	8590500	女性朋友
+persona	persona	8586000	人
+gente	gente	8581500	人们
+hombre	hombre	8577000	男人
+mujer	mujer	8572500	女人
+chico	chico	8568000	男孩
+chica	chica	8563500	女孩
+padre	padre	8559000	父亲
+madre	madre	8554500	母亲
+papa	papá	8550000	爸爸
+mama	mamá	8545500	妈妈
+hermano	hermano	8541000	兄弟
+hermana	hermana	8536500	姐妹
+hijo	hijo	8532000	儿子
+hija	hija	8527500	女儿
+esposo	esposo	8523000	丈夫
+esposa	esposa	8518500	妻子
+trabajo	trabajo	8514000	工作
+oficina	oficina	8509500	办公室
+escuela	escuela	8505000	学校
+universidad	universidad	8500500	大学
+estudiante	estudiante	8496000	学生
+profesor	profesor	8491500	老师 / 教授
+profesora	profesora	8487000	女老师
+hospital	hospital	8482500	医院
+farmacia	farmacia	8478000	药店
+tienda	tienda	8473500	商店
+supermercado	supermercado	8469000	超市
+mercado	mercado	8464500	市场
+restaurante	restaurante	8460000	餐厅
+cafe	café	8455500	咖啡
+te	té	8451000	茶
+agua	agua	8446500	水
+pan	pan	8442000	面包
+comida	comida	8437500	食物 / 饭
+desayuno	desayuno	8433000	早餐
+almuerzo	almuerzo	8428500	午餐
+cena	cena	8424000	晚餐
+calle	calle	8419500	街道
+ciudad	ciudad	8415000	城市
+pueblo	pueblo	8410500	小镇
+estacion	estación	8406000	车站 / 季节
+aeropuerto	aeropuerto	8401500	机场
+tren	tren	8397000	火车
+autobus	autobús	8392500	公交车
+coche	coche	8388000	汽车
+avion	avión	8383500	飞机
+viaje	viaje	8379000	旅行
+vacaciones	vacaciones	8374500	假期
+hotel	hotel	8370000	酒店
+llave	llave	8365500	钥匙
+tiempo	tiempo	8361000	时间 / 天气
+hora	hora	8356500	小时
+minuto	minuto	8352000	分钟
+segundo	segundo	8347500	秒
+semana	semana	8343000	星期
+mes	mes	8338500	月
+lunes	lunes	8334000	星期一
+martes	martes	8329500	星期二
+miercoles	miércoles	8325000	星期三
+jueves	jueves	8320500	星期四
+viernes	viernes	8316000	星期五
+sabado	sábado	8311500	星期六
+domingo	domingo	8307000	星期日
+enero	enero	8302500	一月
+febrero	febrero	8298000	二月
+marzo	marzo	8293500	三月
+abril	abril	8289000	四月
+mayo	mayo	8284500	五月
+junio	junio	8280000	六月
+julio	julio	8275500	七月
+agosto	agosto	8271000	八月
+septiembre	septiembre	8266500	九月
+octubre	octubre	8262000	十月
+noviembre	noviembre	8257500	十一月
+diciembre	diciembre	8253000	十二月
+primavera	primavera	8248500	春天
+verano	verano	8244000	夏天
+invierno	invierno	8239500	冬天
+sol	sol	8235000	太阳
+lluvia	lluvia	8230500	雨
+nieve	nieve	8226000	雪
+viento	viento	8221500	风
+calor	calor	8217000	热
+frio	frío	8212500	冷
+mundo	mundo	8208000	世界
+europa	Europa	8203500	欧洲
+china	China	8199000	中国
+chino	chino	8194500	中文
+ingles	inglés	8190000	英语
+italiano	italiano	8185500	意大利语
+aleman	alemán	8181000	德语
+frances	francés	8176500	法语
+portugues	portugués	8172000	葡萄牙语
+japones	japonés	8167500	日语
+problema	problema	8163000	问题
+pregunta	pregunta	8158500	问题 / 提问
+respuesta	respuesta	8154000	回答
+idea	idea	8149500	想法
+proyecto	proyecto	8145000	项目
+programa	programa	8140500	程序
+sistema	sistema	8136000	系统
+seguridad	seguridad	8131500	安全
+privacidad	privacidad	8127000	隐私
+tecnologia	tecnología	8122500	技术
+computadora	computadora	8118000	电脑
+ordenador	ordenador	8113500	电脑
+teclado	teclado	8109000	键盘
+pantalla	pantalla	8104500	屏幕
+mensaje	mensaje	8100000	消息
+palabra	palabra	8095500	词
+frase	frase	8091000	句子
+idioma	idioma	8086500	语言
+lengua	lengua	8082000	语言
+libro	libro	8077500	书
+historia	historia	8073000	历史 / 故事
+arte	arte	8068500	艺术
+cultura	cultura	8064000	文化
+naturaleza	naturaleza	8059500	自然
+vida	vida	8055000	生活 / 生命
+amor	amor	8050500	爱
+paz	paz	8046000	和平 / 平安
+fe	fe	8041500	信心 / 信仰
+esperanza	esperanza	8037000	盼望 / 希望
+gracia	gracia	8032500	恩典
+verdad	verdad	8028000	真理 / 真相
+iglesia	iglesia	8023500	教会
+oracion	oración	8019000	祷告
+biblia	Biblia	8014500	圣经
+evangelio	Evangelio	8010000	福音
+dios	Dios	8005500	神 / 上帝
+jesus	Jesús	8001000	耶稣
+cristo	Cristo	7996500	基督
+espiritu	Espíritu	7992000	圣灵 / 精神
+alma	alma	7987500	灵魂
+bendicion	bendición	7983000	祝福
+salvacion	salvación	7974000	救恩
+adoracion	adoración	7969500	敬拜
+alabanza	alabanza	7965000	赞美
+devocion	devoción	7960500	虔诚 / 灵修
+grande	grande	7956000	大的
+nuevo	nuevo	7951500	新的
+viejo	viejo	7947000	旧的 / 老的
+malo	malo	7942500	坏的
+bonito	bonito	7938000	漂亮的
+hermoso	hermoso	7933500	美丽的
+lento	lento	7929000	慢的
+largo	largo	7924500	长的
+corto	corto	7920000	短的
+alto	alto	7915500	高的
+bajo	bajo	7911000	低的
+fuerte	fuerte	7906500	强的
+debil	débil	7902000	弱的
+verdadero	verdadero	7897500	真实的
+falso	falso	7893000	假的
+correcto	correcto	7888500	正确的
+libre	libre	7884000	自由的
+ocupado	ocupado	7879500	忙碌的
+feliz	feliz	7875000	快乐的
+alegre	alegre	7870500	喜乐的
+triste	triste	7866000	悲伤的
+cansado	cansado	7861500	累的
+listo	listo	7857000	准备好的
+abierto	abierto	7852500	开着的
+cerrado	cerrado	7848000	关着的
+lleno	lleno	7843500	满的
+vacio	vacío	7839000	空的
+limpio	limpio	7834500	干净的
+oscuro	oscuro	7825500	暗的
+sencillo	sencillo	7821000	简单的
+complejo	complejo	7816500	复杂的
+posible	posible	7812000	可能的
+imposible	imposible	7807500	不可能的
+necesario	necesario	7803000	必要的
+util	útil	7798500	有用的
+inutil	inútil	7794000	无用的
+diferente	diferente	7789500	不同的
+distinto	distinto	7785000	不同的
+igual	igual	7780500	相同的
+mismo	mismo	7776000	同一个
+otro	otro	7771500	其他的
+primero	primero	7767000	第一
+tercero	tercero	7762500	第三
+mejor	mejor	7758000	更好的
+peor	peor	7753500	更差的
+mayor	mayor	7749000	更大的
+menor	menor	7744500	更小的
+eficiencia	eficiencia	7740000	效率
+productividad	productividad	7735500	生产力
+velocidad	velocidad	7731000	速度
+precision	precisión	7726500	准确率
+estabilidad	estabilidad	7722000	稳定性
+simplicidad	simplicidad	7717500	简洁性
+calidad	calidad	7713000	质量
+cantidad	cantidad	7708500	数量
+realidad	realidad	7704000	现实
+libertad	libertad	7699500	自由
+sociedad	sociedad	7695000	社会
+comunidad	comunidad	7690500	社区
+responsabilidad	responsabilidad	7686000	责任
+posibilidad	posibilidad	7681500	可能性
+oportunidad	oportunidad	7677000	机会
+actividad	actividad	7672500	活动
+capacidad	capacidad	7668000	能力
+dificultad	dificultad	7663500	困难
+necesidad	necesidad	7659000	必要性
+felicidad	felicidad	7654500	幸福
+identidad	identidad	7650000	身份
+prioridad	prioridad	7645500	优先级
+humildad	humildad	7636500	谦卑
+eternidad	eternidad	7632000	永恒
+humanidad	humanidad	7627500	人类
+sinceridad	sinceridad	7623000	真诚
+fidelidad	fidelidad	7618500	忠诚
+piedad	piedad	7614000	虔诚 / 怜悯
+voluntad	voluntad	7609500	意志
+sabiduria	sabiduría	7605000	智慧
+alegria	alegría	7600500	喜乐
+energia	energía	7596000	能量
+economia	economía	7591500	经济
+filosofia	filosofía	7587000	哲学
+psicologia	psicología	7582500	心理学
+geografia	geografía	7578000	地理
+biologia	biología	7573500	生物
+fotografia	fotografía	7569000	摄影
+bateria	batería	7564500	电池
+garantia	garantía	7560000	保证
+mayoria	mayoría	7555500	大多数
+minoria	minoría	7551000	少数
+categoria	categoría	7546500	类别
+teoria	teoría	7542000	理论
+memoria	memoria	7537500	记忆 / 内存
+version	versión	7533000	版本
+funcion	función	7528500	功能
+opcion	opción	7524000	选项
+seccion	sección	7519500	部分
+region	región	7515000	地区
+nacion	nación	7510500	民族 / 国家
+religion	religión	7506000	宗教
+tradicion	tradición	7501500	传统
+condicion	condición	7497000	条件
+posicion	posición	7492500	位置
+creacion	creación	7488000	创造
+proteccion	protección	7483500	保护
+correccion	corrección	7479000	纠正
+traduccion	traducción	7474500	翻译
+construccion	construcción	7470000	建设
+produccion	producción	7465500	生产
+evolucion	evolución	7461000	演进
+revolucion	revolución	7456500	革命
+configuracion	configuración	7452000	配置
+instalacion	instalación	7447500	安装
+actualizacion	actualización	7443000	更新
+aplicacion	aplicación	7438500	应用
+combinacion	combinación	7434000	组合
+comparacion	comparación	7429500	比较
+conversacion	conversación	7425000	对话
+demostracion	demostración	7420500	演示
+explicacion	explicación	7416000	解释
+generacion	generación	7411500	一代 / 生成
+integracion	integración	7407000	集成
+migracion	migración	7402500	迁移
+operacion	operación	7398000	操作
+optimizacion	optimización	7393500	优化
+preparacion	preparación	7389000	准备
+presentacion	presentación	7384500	展示
+recomendacion	recomendación	7380000	推荐
+verificacion	verificación	7375500	验证
+sincronizacion	sincronización	7371000	同步
+transcripcion	transcripción	7366500	转写
+diseno	diseño	7362000	设计
+tamano	tamaño	7357500	大小
+dano	daño	7353000	损害
+bano	baño	7348500	浴室
+montana	montaña	7344000	山
+campana	campaña	7339500	活动
+ensenanza	enseñanza	7335000	教导
+extrano	extraño	7330500	奇怪的 / 陌生
+engano	engaño	7326000	欺骗
+panuelo	pañuelo	7321500	手帕
+muneca	muñeca	7317000	手腕
+pestana	pestaña	7312500	标签页 / 睫毛
+contrasena	contraseña	7308000	密码
+resena	reseña	7303500	评论
+senal	señal	7299000	信号
+dueno	dueño	7294500	主人
+empeno	empeño	7290000	努力
+desempeno	desempeño	7285500	表现 / 性能
+carino	cariño	7281000	关爱
+guino	guiño	7276500	眨眼
+lio	lío	7272000	麻烦
+rio	río	7267500	河流
+tio	tío	7263000	叔叔
+tia	tía	7258500	阿姨
+mio	mío	7249500	我的
+envio	envío	7245000	发送
+desafio	desafío	7240500	挑战
+confio	confío	7231500	我信任
+sonrio	sonrío	7227000	我微笑
+actuo	actúo	7222500	我行动
+continuo	continúo	7218000	我继续
+evaluo	evalúo	7213500	我评估
+situo	sitúo	7209000	我定位
+acentuo	acentúo	7204500	我强调
+buho	búho	7200000	猫头鹰
+grua	grúa	7195500	起重机
+menu	menú	7191000	菜单
+tabu	tabú	7186500	禁忌
+pinguino	pingüino	7182000	企鹅
+verguenza	vergüenza	7177500	羞愧
+antiguedad	antigüedad	7173000	古老
+bilingue	bilingüe	7168500	双语的
